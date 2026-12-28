@@ -1,0 +1,16 @@
+ticker,name,role,style,fee_ocf_pct,fund_size_gbp_m,launch_year,manager
+FTAL.L,SPDR FTSE UK All Share UCITS ETF (Acc),Benchmark,Passive index,0.002,,2012,State Street Global Advisors
+FGT.L,Finsbury Growth & Income Trust,Fund,Quality growth,0.0066,1003,1926,"Nick Train, Lindsell Train"
+CTY.L,City of London Investment Trust,Fund,Equity income,0.0036,3110,1891,"Job Curtis, Janus Henderson Investors"
+MRC.L,Mercantile Investment Trust,Fund,Small and mid cap,0.0049,2125,1884,"Guy Anderson, Manasij Hajra, J.P. Morgan Asset Management"
+EDIN.L,Edinburgh Investment Trust,Fund,Equity income,0.0052,1192,1889,"Imran Sattar, Emily Barnard, Liontrust Asset Management"
+MUT.L,Murray Income Trust,Fund,Equity income,0.0048,1096,1923,"Adrian Frost, Nick Shenton, Andy Marsh, Jamie Lindsay, Artemis Fund Managers Limited"
+TMPL.L,Temple Bar Investment Trust,Fund,Value,0.0059,1400,1926,"Ian Lance, Nicholas Purves, RWC Asset Management (Redwheel)"
+FSV.L,Fidelity Special Values,Fund,Value,0.0068,1763,1994,"Alexander B. Wright, Jonathan Winton, Fidelity"
+JCH.L,JPMorgan Claverhouse Investment Trust,Fund,Equity income,0.0062,604,1963,"Anthony Lynch, Katen Patel, Callum Abbot, J.P. Morgan Asset Management"
+LWDB.L,Law Debenture Corporation,Fund,Equity income,0.0056,1772,1889,"James Henderson, Laura Foll, Law Debenture Corporation"
+HSL.L,Henderson Smaller Companies Investment Trust,Fund,Small and mid cap,0.0053,629,1955,"Indriatti van Hien, Cassie Herlihy, Janus Henderson Investors"
+ASL.L,Aberforth Smaller Companies Trust,Fund,Small and mid cap,0.008,1623,1990,"Peter Robert Shaw, Jeremy George Alexander Hall, Euan Robin Macdonald, Samuel George Ford, Duncan MacInnes, Robert Scott Moncrieff, Aberforth Partners"
+LWI.L,Lowland Investment Company,Fund,Equity income,0.0066,487,1963,"James Henderson, Laura Foll, Janus Henderson Investors"
+MRCH.L,Merchants Trust,Fund,Equity income,0.0054,1141,1889,"Andrew Koch, Simon Gergel, Richard Knight, Allianz Global Investors"
+SCP.L,Schroder UK Mid Cap Fund,Fund,Small and mid cap,0.0087,187,2003,"Andy Brough, Jean Roche, Schroder Investment Management"
